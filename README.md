@@ -2,7 +2,8 @@
 
 ## System Diagram
 
-![alt text](<Sys Diagram.png>)
+<img width="936" height="691" alt="Sys Diagram" src="https://github.com/user-attachments/assets/866d0fae-8f73-483f-ac73-aed0c3dcb387" />
+
 
 ## Features
 
